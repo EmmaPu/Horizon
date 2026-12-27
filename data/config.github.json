@@ -65,7 +65,7 @@
         "type": "trending",
         "enabled": true,
         "category": "github-trending",
-        "profile": "tech-news"
+        "profile": "tech-blog"
       }
     ],
     "hackernews": {
