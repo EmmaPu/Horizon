@@ -65,7 +65,7 @@
         "type": "trending",
         "enabled": true,
         "category": "github-trending",
-        "profile": "tech-news"
+        "profile": "tech-blog"
       }
     ],
     "hackernews": {
@@ -75,6 +75,20 @@
       "profile": "tech-news"
     },
     "rss": [
+      {
+  "name": "华尔街见闻",
+  "url": "https://dedicated.wallstreetcn.com/rss.xml",
+  "enabled": true,
+  "category": "finance",
+  "profile": "finance-news"
+},
+{
+  "name": "WSJ Markets",
+  "url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain",
+  "enabled": true,
+  "category": "finance",
+  "profile": "finance-news"
+},
       {
         "name": "Simon Willison",
         "url": "https://simonwillison.net/atom/everything/",
@@ -168,7 +182,18 @@
       "tech-blog",
       "finance-news"
     ],
-    "category_groups": {},
+    "category_groups": {
+  "github": {
+    "name": "GitHub Trending",
+    "limit": 10,
+    "categories": ["github-trending"]
+  },
+  "finance": {
+    "name": "Finance",
+    "limit": 8,
+    "categories": ["finance"]
+  }
+},
     "default_group": "other",
     "default_group_limit": null
   },
