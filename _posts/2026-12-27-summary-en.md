@@ -6,258 +6,351 @@ lang: en
 ---
 
 {% raw %}
-> From 55 items, 11 important content pieces were selected
+> From 55 items, 18 important content pieces were selected
 
 ---
 
 **Technology News**
-1. [Epoch AI estimates 11-month lag for laptop-sized open models](#item-tech-news-1) ⭐️ 7.0/10
-2. [The Bitter Lesson of Biology: Compute Doesn’t Always Win](#item-tech-news-2) ⭐️ 7.0/10
-3. [WSJ: North Korean Hackers Used US AI to Steal Files From 1,400+ Victims](#item-tech-news-3) ⭐️ 7.0/10
-4. [Ant Ling open-sources Ling-3.3-flash with 1M-token context](#item-tech-news-4) ⭐️ 7.0/10
-5. [agent-wechat claims from-scratch Rust WeChat client with full protocol](#item-tech-news-5) ⭐️ 7.0/10
-6. [Hackers Use AI to Breach Settlement Accounts at 50+ Chinese Payment Firms](#item-tech-news-6) ⭐️ 7.0/10
-7. [Xiaohongshu Releases AI-Agent CLI for Mini-Tool Development and Publishing](#item-tech-news-7) ⭐️ 7.0/10
+1. [Hackers Use AI to Breach Settlement Accounts at 50+ Chinese Payment Firms](#item-tech-news-1) ⭐️ 8.0/10
+2. [Proxmox VE Flaw Lets Console-Permitted Container Users Gain Host Root](#item-tech-news-2) ⭐️ 7.0/10
+3. [WSJ: North Korean hackers used U.S. AI tools to steal 1,400+ victims' files](#item-tech-news-3) ⭐️ 7.0/10
+4. [Unverified GitHub project claims pure-Rust WeChat client](#item-tech-news-4) ⭐️ 7.0/10
+
+**Technology Blog**
+1. [kalil0321/reverse-api-engineer: Website-to-Typed-API-Client Tool](#item-tech-blog-1) ⭐️ 2.0/10
+2. [thesysdev/openui: A Generative UI Standard Listing](#item-tech-blog-2) ⭐️ 2.0/10
+3. [Alibaba open-code-review: hybrid pipeline and LLM agent](#item-tech-blog-3) ⭐️ 2.0/10
+4. [google-gemini/demolab: Gemini Demo Skills, Prompts, and Scripts](#item-tech-blog-4) ⭐️ 2.0/10
+5. [pi-web: TypeScript Web UI for the pi Coding Agent](#item-tech-blog-5) ⭐️ 2.0/10
+6. [Horizon: AI-Powered News Radar on GitHub Trending](#item-tech-blog-6) ⭐️ 1.0/10
+7. [agent-sprite-forge: 2D Game Art Agent Skills on GitHub](#item-tech-blog-7) ⭐️ 1.0/10
+8. [Metadata-Only Trending Listing for an AI UI/UX Skill](#item-tech-blog-8) ⭐️ 1.0/10
+9. [google/or-tools: A GitHub Trending Entry Without Technical Detail](#item-tech-blog-9) ⭐️ 1.0/10
+10. [anthropics/claude-code-action Appears on GitHub Trending](#item-tech-blog-10) ⭐️ 1.0/10
 
 **Financial News**
-1. [China Jan–Nov Industrial Profits Rise 14.8%, Led by Electronics](#item-finance-news-1) ⭐️ 8.0/10
-2. [Morgan Stanley Flags 38-Gigawatt AI Power Gap in 2027 Outlook](#item-finance-news-2) ⭐️ 7.0/10
-3. [AI-Assisted Attack Hits Bank Links of 50-Plus Chinese Payment Institutions](#item-finance-news-3) ⭐️ 7.0/10
-4. [China's chip equipment imports hit record $31.5 billion in first 11 months of 2026](#item-finance-news-4) ⭐️ 7.0/10
+1. [BofA Survey: 56% of Fund Managers Expect AI Capex Cuts Within Six Months](#item-finance-news-1) ⭐️ 8.0/10
+2. [Morgan Stanley flags AI power and financing constraints in 2027 outlook](#item-finance-news-2) ⭐️ 7.0/10
+3. [China Jan–Nov industrial profits up 14.8%, led by electronics](#item-finance-news-3) ⭐️ 7.0/10
+4. [Caixin: Over 50 Chinese payment firms hacked with AI tools](#item-finance-news-4) ⭐️ 7.0/10
 
 ---
 
 ## Technology News
 
 <a id="item-tech-news-1"></a>
-### [Epoch AI estimates 11-month lag for laptop-sized open models](https://epoch.ai/data-insights/laptop-open-models-eci-gap) ⭐️ 7.0/10
+### [Hackers Use AI to Breach Settlement Accounts at 50+ Chinese Payment Firms](https://finance.caixin.com/2026-12-26/102519369.html) ⭐️ 8.0/10
 
-Epoch AI data indicate that laptop-sized open models trail frontier AI by roughly 11 months. The comparison is an index-based capability estimate rather than a newly shipped model or a claim that the models behave identically in practice.
+Caixin reported on December 26 that multiple payment-industry sources said hackers used AI tools to breach the settlement accounts on bank-enterprise direct-connection ports at more than 50 Chinese third-party payment institutions, with individual enterprise accounts losing several million yuan; the latest attack wave occurred on the night of December 24. According to those sources, attackers exploited vulnerabilities in enterprise-side ERP and OA systems, modified system code, and then sent transfer instructions to banks. Two sources confirmed that one company that suffered losses used an interface provided by an agent, or fourth-party provider, of a third-party payment institution based in Shanghai. The report relies on industry sources, gives no technical detail on the vulnerabilities or AI tools used, and names neither the payment institutions nor the affected company.
 
-hackernews · ksec · Dec 26, 16:19 · [Discussion](https://news.ycombinator.com/item?id=51062875)
+telegram · zaihuapd · Dec 26, 15:08
 
-**「Background」** Epoch AI's comparison uses the Epoch Capabilities Index \(ECI\), which aggregates results from more than 50 AI tests into a single score; Epoch AI puts the average lag for open-weight models under 40 billion parameters at 11.2 months, while Tom's Hardware frames the hardware class as models that fit on a 48GB MacBook Pro \[tool-2-1\]\[tool-2-3\]. Tom's Hardware also reports that the lag varies by task, at five to seven months for coding and science but more than two years for factual tasks \[tool-2-3\].
+**「Context」** Bank-enterprise direct connection links a company's internal systems directly to bank payment interfaces, allowing payment instructions to be sent without manual entry through a bank portal. Caixin says the reported attacks are the first mainland China cases in a global wave of AI-assisted attacks on financial systems that began in late September 2026.
 
-**「Impact」** For teams considering laptop-sized open models as substitutes for frontier systems, the disagreement indicates that an aggregate score is not enough: evaluations should cover context length, function calling, loop behavior, and the quantization that fits available memory.
+**「Why it matters」** The reported attack path means that compromising ERP or OA code can generate transfer instructions that travel to the bank over an otherwise legitimate direct-connection link, shifting settlement security concerns beyond the payment institution's own platform to enterprise systems and any fourth-party intermediary. The report does not identify the institutions involved or say whether the stolen funds were recovered, leaving companies to determine whether their bank links depend on the affected providers.
 
-**「Community discussion」** Commenters challenged the headline equivalence, with one arguing that Qwen 3.8 27B is far from GPT-5 on context window, context collapse, function calling, and loop behavior, and questioning ECI's aggregation of other benchmarks. Others focused on hardware constraints: they argued that available memory and usable quantization explain the concentration around 30B models, while a 128GB M3 Max owner reported that a local Mistral 5 Nano rivaled GPT-6 Luna but noted prompt-processing limits on pre-M5 Macs.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://epoch.ai/data-insights/laptop-open-models-eci-gap">Laptop - sized open models match frontier 11 months later | Epoch AI</a></li>
-<li><a href="https://www.tomshardware.com/tech-industry/artificial-intelligence/a-macbook-pro-could-run-ai-as-capable-as-claude-fable-5-by-mid-2027-laptop-sized-models-are-five-to-seven-months-behind-on-coding-and-science-but-more-than-two-years-behind-on-facts">Frontier AI capabilities reach 48GB laptops in 11 .2 months on...</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#AI models`, `#open-source AI`, `#model benchmarks`, `#AI hardware`, `#Epoch AI`
+**Tags**: `#cybersecurity`, `#AI-assisted attacks`, `#payment systems`, `#fintech`, `#China`
 
 ---
 
 <a id="item-tech-news-2"></a>
-### [The Bitter Lesson of Biology: Compute Doesn’t Always Win](https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology) ⭐️ 7.0/10
+### [Proxmox VE Flaw Lets Console-Permitted Container Users Gain Host Root](https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root) ⭐️ 7.0/10
 
-A new essay by Aaron Feller, “The Bitter Lesson of Biology,” argues that biology is a domain where the compute-centric AI “bitter lesson”—the expectation that general, compute-heavy methods eventually beat hand-engineered knowledge—runs into physical complexity, messy data, and weak standardization. For researchers applying AI to biology, the piece is an argument and synthesis rather than a report of new experimental results.
+A reported Proxmox VE vulnerability, CVE-2026-157312, lets an authenticated user with console permission on a container execute commands as root on the host, according to StepSecurity. The issue is a privilege escalation from delegated console access rather than an automatic or unauthenticated container escape, so exposure depends on whether a deployment grants non-root users VNC or SPICE console access to containers.
 
-hackernews · JohnHammersley · Dec 26, 14:51 · [Discussion](https://news.ycombinator.com/item?id=51061657)
+hackernews · acossta · Dec 26, 17:35 · [Discussion](https://news.ycombinator.com/item?id=51063954)
 
-**「Background」** The essay engages the “bitter lesson” associated with Rich Sutton, which holds that general methods leveraging compute tend to outperform approaches built on hand-engineered domain knowledge as scale increases. Feller applies that framing to biology and argues that the domain’s physical constraints and data problems complicate the usual scaling story.
+**「Background」** An external vulnerability summary describes CVE-2026-157312 as an integer overflow in Proxmox VE's spiceterm console service before version 3.4.3, and a separate advisory lists Proxmox VE 9.3 and earlier as affected. Because spiceterm runs as root on the Proxmox host, the console service sits outside the container's isolation boundary and a flaw there can cross into host privileges.
 
-**「Impact」** For computational biologists and machine-learning teams, the argument implies that model scaling should be paired with better experimental design and data collection—such as time-resolved sampling—before compute is expected to compensate for noisy measurements.
+**「Impact」** For affected deployments, delegated container console access should be treated as equivalent to host root until the console component is fixed: administrators should review which non-root accounts have VNC or SPICE console permission and remove it where it is not required.
 
-**「Community Discussion」** A commenter who spent five years in synthetic biology agreed that biology lacks the clean “API” boundaries computer science assumes, and a chronobiologist said most mouse and human studies use single time points that smear meaningful daily phase information. Another commenter argued that recent practical AI progress often comes from neurosymbolic systems and agentic harnesses that add deterministic validation and course correction, so hand-engineered structure has not disappeared.
+**「Community Discussion」** Commenters pushed back on treating the flaw as a general container-escape problem; one summarized it as host-root escalation for logged-in Proxmox users with read console \(VNC, SPICE\) permission and called it a "non event" for most systems they had worked on. Others argued more broadly that microVMs should replace LXC-style containers, while another commenter said they had not seen LXC in production and considered it mainly suitable for homelabs and testing.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://daily.dev/posts/the-bitter-lesson-of-biology-compute-doesn-t-always-win-4jfsnpgee">The bitter lesson of biology: Compute doesn’t always win</a></li>
+<li><a href="https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root">Proxmox VE CVE - 2026 - 157312 : Console Flaw Lets Container Users...</a></li>
+<li><a href="https://brandefense.io/knowledge-hub/vulnerabilities/cve-2026-157312/">CVE - 2026 - 157312 : Proxmox Console RCE, Fix Status</a></li>
+<li><a href="https://johnjean.io/advisories/proxmox-ve-hypervisor-takeover-from-console/">CVE - 2026 - 157312 | Proxmox VE &lt;= 9.3: hypervisor... | John Jean</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#AI limits`, `#computational biology`, `#machine learning`, `#scientific computing`, `#technology criticism`
+**Tags**: `#security vulnerability`, `#Proxmox VE`, `#privilege escalation`, `#virtualization`, `#containers`
 
 ---
 
 <a id="item-tech-news-3"></a>
-### [WSJ: North Korean Hackers Used US AI to Steal Files From 1,400+ Victims](https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b?st=6SzTEH) ⭐️ 7.0/10
+### [WSJ: North Korean hackers used U.S. AI tools to steal 1,400+ victims' files](https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b?st=6SzTEH) ⭐️ 7.0/10
 
-The Wall Street Journal reported, in a summary relayed by a Telegram channel, that North Korean hackers used US AI tools including Claude to develop malware and that servers linked to the operation held files stolen from more than 1,400 victims. The summary says the group had compromised at least five Binance employees' computers, including two executives, before a $6 billion Binance theft in October. It also cites Claude chat titles indicating attempts to steal passwords and keystrokes, and describes fake video calls used to record victims and lure them into installing malware through a bogus app “update.” The secondary account provides no technical detail on how the AI contributed or how safeguards were bypassed, and it does not substantiate the $6 billion loss figure.
+According to a Wall Street Journal investigation cited in this report, North Korean hackers used U.S. AI tools to develop malware and stored files stolen from more than 1,400 victims on related servers. Before October's $6 billion Binance theft, the group had reportedly breached at least five Binance employee computers, including those of two executives. The report says Claude chat titles show attempts to steal passwords and keyboard input, and describes a tactic of using fake video calls to covertly record victims, persuade them to install a malicious "update," steal cryptocurrency, and reuse the recordings to lure the next target.
 
 telegram · zaihuapd · Dec 26, 05:56
 
-**「Context」** Other summaries of the Journal's investigation identify the operation as the FaceStealer campaign and report that it stole more than $400 million in cryptocurrency from over 1,400 victims. The Journal examined servers linked to the campaign that contained the stolen files and the attackers' browsing histories, search queries and AI chat titles, and it reported that Gemini was opened on 121 days and ChatGPT on 107.
+**「Background」** The Journal said October's $6 billion Binance heist was not the first time North Korean operatives had breached the exchange \(tool-1-2\). Coverage of the same Journal investigation says the hackers used several U.S.-made AI tools, including Google Gemini, Anthropic's Claude, OpenAI's ChatGPT and xAI's Grok \(tool-1-1\).
 
-**「Impact」** Because the Journal's account relies on AI chat titles and attacker search records, security teams investigating similar intrusions may need to preserve AI-provider logs and account metadata as evidence. Anthropic's September 2026 threat-intelligence report separately documented Claude being used for reconnaissance, exploitation and data theft, including in autonomous cyber operations.
+**「Impact」** For crypto exchanges, the reported compromise of employee machines shows that staff endpoints remain a direct path to exchange systems; Forbes reported the Binance hack began with one engineer's laptop \(tool-3-3\). Employees should treat unsolicited video calls and app-"update" prompts as potential malware delivery.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.aa.com.tr/en/asia-pacific/north-korean-hackers-use-us-ai-tools-to-steal-over-400m-in-crypto-report/4171981">North Korean hackers use US AI tools to steal over $ 400 M in crypto...</a></li>
-<li><a href="https://koinbulteni.com/en/at-least-5-employees-computers-hacked-before-6-billion-binance-heist-296330.html">At Least 5 Employees’ Computers Hacked Before $ 6 Billion Binance ...</a></li>
-<li><a href="https://agenccy.ai/news/north-korean-hackers-opened-gemini-on-121-days-but-the-400m-is-not-an-ai-tally/">FaceStealer hackers opened Gemini on 121 days</a></li>
-<li><a href="https://www.anthropic.com/threat-intelligence-report-september-2026">Countering misuse of AI: September 2026 / Anthropic</a></li>
-<li><a href="https://thehackernews.com/2026/09/claude-used-to-automate-exploitation.html">Claude Used to Automate Exploitation and Data Theft Across ...</a></li>
+<li><a href="https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/">North Korean crypto hacks are reportedly powered by AI and ...</a></li>
+<li><a href="https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b">North Korea’s Hackers Used American AI to Steal Faces, Files ...</a></li>
+<li><a href="https://www.forbes.com/sites/digital-assets/2026/10/30/binances-63-billion-hack-started-with-one-engineers-laptop/">Binance $6.3 Billion Crypto Hack: What Happened - Forbes</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#AI security`, `#cybersecurity`, `#LLM misuse`, `#malware`, `#cryptocurrency`
+**Tags**: `#cybersecurity`, `#AI misuse`, `#nation-state threats`, `#cryptocurrency theft`, `#malware`
 
 ---
 
 <a id="item-tech-news-4"></a>
-### [Ant Ling open-sources Ling-3.3-flash with 1M-token context](https://www.bjnews.com.cn/detail/1798260168129048.html) ⭐️ 7.0/10
+### [Unverified GitHub project claims pure-Rust WeChat client](https://github.com/thisnick/agent-wechat) ⭐️ 7.0/10
 
-Ant Ling has released and open-sourced Ling-3.3-flash, a model with a 1M-token context window. The listed price is 2.2 RMB per million input tokens and 8.8 RMB per million output tokens, with cache hits at 0.22 RMB. Artificial Analysis's intelligence index gives it 41 points, up from 30 for the previous generation, ranking it second among open-source models globally and first among open-source Flash models. The announcement gives no architecture or evaluation-methodology details, so the ranking rests on that single index.
-
-telegram · zaihuapd · Dec 26, 07:55
-
-**「Background」** Ling-3.3-flash is the successor to Ling-3.2-flash, which scored 30 on the Artificial Analysis Intelligence Index. Artificial Analysis's model listing places the new release at 41 on Intelligence Index v5.1.1, above the median of 30 for open-weight models with more than 150 billion parameters.
-
-**「Impact」** The 1M-token window and published rates make Ling-3.3-flash a candidate for long-document or agent workloads; teams should independently verify task performance because the headline position comes from a single index and the brief provides no architecture or deployment details.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://artificialanalysis.ai/models/ling-3-3-flash">Ling 3 . 3 Flash - Intelligence , Performance... | Artificial Analysis</a></li>
-<li><a href="https://temperature2.com/p/2026-12-26-ling-3-3-flash-scores-41-at-560b/">Ling - 3 . 3 - flash scores 41 at the same 560B size</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#open-source LLM`, `#model release`, `#benchmarks`, `#long context`, `#LLM pricing`
-
----
-
-<a id="item-tech-news-5"></a>
-### [agent-wechat claims from-scratch Rust WeChat client with full protocol](https://github.com/thisnick/agent-wechat) ⭐️ 7.0/10
-
-The GitHub project thisnick/agent-wechat is presented as an open-source, standalone WeChat client written in pure Rust, claiming to reimplement the native protocol stack from scratch without the official client, DLL hooks, or RPA. The post says it supports 1:1 and group audio/video calls, SILK voice, Channels, Moments, saved notes, transfers and red packets, official accounts, and mini programs, along with in-place read/write access to the official Linux encrypted database and compilation to WASM. It also claims a single Rust codebase delivering a native desktop app, CLI, HTTP/SSE/WebSocket API, and AI-agent plugin, with 750,000 lines written in under 11 months largely by one developer using AI. These scope and feature-parity claims come from a single Telegram post and remain unverified.
+A GitHub project called thisnick/agent-wechat is being promoted as a complete, independent WeChat client written in pure Rust, with no OpenSSL dependency and the ability to compile to WASM for third-party reuse. According to the Telegram post, it reimplements WeChat's native protocol stack from scratch and can read and write the official Linux client's encrypted database in place, abandoning the official client, DLL hooks, and RPA. Claimed feature coverage includes 1:1 and group audio/video calls, SILK voice messages, Channels, Moments, saved notes, transfers and red packets, official accounts, and mini programs, delivered as a cross-platform native desktop app, a CLI, an HTTP/SSE/WebSocket API, and AI agent plugins. The author is said to have written roughly 750,000 lines of code in under 11 months, largely solo with AI assistance; none of these claims has been independently verified.
 
 telegram · zaihuapd · Dec 26, 14:33
 
-**「Background」** According to the project's GitHub repository, agent-wechat is based on the official WeChat for Linux implementation and aims to provide full client features across desktop, CLI, API, and AI-agent use without running the official app. Its documentation says every client goes through an HTTP API and that it can pick up an existing WeChat for Linux profile with its history.
+**「Prior approaches」** The project's own description frames it as an alternative to methods that drive the official WeChat client, such as GUI clicking, accessibility scraping, VNC containers, or Windows DLL and memory hooks that break when the client updates, and pitches the result as API and CLI access to a WeChat account. Its stated goal is to let AI agents read messages, send replies, manage conversations, and handle media directly, and GitHub release notes for the Rust crates show active work on Moments and profile features.
 
-**「Impact」** Because the project claims to operate without the official WeChat app and to read and write its encrypted database, anyone considering connecting a real profile faces unresolved account-safety and WeChat terms-of-service questions, while independent confirmation of protocol coverage and feature parity is absent.
+**「Who it matters to」** Developers who want programmatic WeChat access for tooling or agent integrations would gain a Rust crate, CLI, and multi-protocol API instead of brittle client automation, but the project's own description and the source post rest on vendor claims, so feature completeness, protocol stability, and security should be checked against the code before any production use.
 
 <details><summary>References</summary>
 <ul>
 <li><a href="https://github.com/thisnick/agent-wechat">GitHub - thisnick/agent-wechat: Open source WeChat client ...</a></li>
-<li><a href="https://thisnick.github.io/agent-wechat/">agent-wechat | agent-wechat - thisnick.github.io</a></li>
+<li><a href="https://thisnick.me/projects/agent-wechat/">Agent WeChat — Nick</a></li>
+<li><a href="https://github.com/thisnick/agent-wechat/releases">Releases · thisnick/agent-wechat · GitHub</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#rust`, `#wechat`, `#reverse-engineering`, `#open-source`, `#protocols`
+**Tags**: `#Rust`, `#reverse engineering`, `#open source`, `#WeChat`, `#AI agents`
 
 ---
 
-<a id="item-tech-news-6"></a>
-### [Hackers Use AI to Breach Settlement Accounts at 50+ Chinese Payment Firms](https://finance.caixin.com/2026-12-26/102519369.html) ⭐️ 7.0/10
+## Technology Blog
 
-Caixin reported on Dec. 26 that hackers used AI tools to breach the bank-enterprise direct-link settlement accounts of more than 50 Chinese third-party payment institutions, with the most recent wave occurring on the night of Dec. 24. According to unidentified payment-industry sources, attackers entered enterprise-side ERP or OA systems, modified their code, and sent fraudulent transfer instructions to banks, with individual enterprise accounts losing several million yuan. Two of those sources said the direct-link interface used by one company that suffered losses was provided by an agent—a fourth-party institution—of a Shanghai third-party payment provider. Caixin described the episode as the first mainland China case in a wave of AI-assisted attacks on financial systems since late September 2026; the report did not name the institutions or cite an official confirmation.
+<a id="item-tech-blog-1"></a>
+### [kalil0321/reverse-api-engineer: Website-to-Typed-API-Client Tool](https://github.com/kalil0321/reverse-api-engineer) ⭐️ 2.0/10
 
-telegram · zaihuapd · Dec 26, 15:08
+github · kalil0321 · Dec 27, 03:46
 
-**「Background」** Bank-enterprise direct connection is an interface that lets a company's ERP or treasury system send payment instructions directly to its bank, making the enterprise's own software part of the payment-control chain. In the arrangement described by Caixin, a third-party payment institution can be separated from the customer-facing interface by an agent, or fourth-party institution, that supplies the direct link.
+**「Background」** Building a typed API client from an existing website normally means manually mapping undocumented endpoints into typed code. The repository kalil0321/reverse-api-engineer is listed as addressing that task, described as a tool that reverse engineers any website into a typed API client.
 
-**「Impact」** For companies and payment providers using such links, the attack path means the enterprise-side ERP or OA environment is part of the payment boundary: altered code can produce transfer instructions sent through the legitimate direct-link channel. Caixin did not identify the affected payment institutions or report whether the stolen funds were recovered.
+**「Solution」** The listing offers only a one-line description and metadata: the project is written in Python and is said to work with Claude Code, Codex, Cursor, and OpenCode. It appeared on GitHub's daily trending list with 13,073 total stars and 1,380 stars gained that day. No implementation details, generated client examples, benchmarks, or limitations accompany the entry, so the tool's actual mechanism and output quality cannot be assessed from this source.
 
-**Tags**: `#cybersecurity`, `#AI misuse`, `#fintech`, `#payments`, `#China`
+**「Takeaway」** The repository's rapid trending indicates strong interest in automated, AI-assisted reverse engineering of websites into typed clients, but the listing alone provides no technical evidence to evaluate the approach.
+
+**Tags**: `#developer-tools`, `#api-client-generation`, `#reverse-engineering`, `#github-trending`
 
 ---
 
-<a id="item-tech-news-7"></a>
-### [Xiaohongshu Releases AI-Agent CLI for Mini-Tool Development and Publishing](https://miniapp-sandbox.xiaohongshu.com/minitool/guide/docs/agent-setup) ⭐️ 7.0/10
+<a id="item-tech-blog-2"></a>
+### [thesysdev/openui: A Generative UI Standard Listing](https://github.com/thesysdev/openui) ⭐️ 2.0/10
 
-Xiaohongshu has released an official mini-tool CLI, redminitool v0.2.2, alongside an open-source Skill and MCP Server for AI agents. The tooling supports QR-code login, a local simulator, real-device preview, and package submission for review; individually verified accounts can also apply to enable paid features and tipping. The mini-tool container provides built-in access to models including DeepSeek without requiring an API key or developer token fees, but this interface remains in a closed, allowlisted beta. The CLI is limited to development, preview, and publishing management—it does not support in-site search or note-copy scraping—and the free or paid model selected at first release cannot be changed after launch.
+github · thesysdev · Dec 27, 03:46
 
-telegram · zaihuapd · Dec 27, 02:23
+**「Background」** Thesysdev's openui appears as a daily GitHub trending entry described only as "The Open Standard for Generative UI," written in TypeScript. The listing reports 26,893 total stars and 938 stars added that day, but provides no explanation of the problem it addresses or the context behind the standard.
 
-**「Background」** Xiaohongshu mini-tools run in an offline H5 container and are built with HTML, CSS, and JavaScript; creators package the entry point and static assets as a ZIP and preview and upload it through the creator platform. The new CLI brings that workflow into an agent-oriented command-line tool.
+**「Solution」** No central insight, architecture, or implementation is available in the supplied material. The only technical signals are the one-line description and the TypeScript language tag; how the standard represents generative interfaces, what it specifies, or how it is used cannot be determined from this page alone. The star figures indicate attention, not verified technical merit, and no community commentary or supporting evidence accompanies them.
 
-**「Impact」** Developers building agent-driven mini-tools can automate preview and submission through the CLI, Skill, and MCP Server, but must decide on free or paid monetization before the first release because that choice is permanent. Access to the no-API-key model interface will also depend on allowlist approval while it remains in beta.
+**「Takeaway」** Popularity signals such as trending placement and star counts cannot substitute for documentation, so the repository's actual design and durability remain unassessed pending its README and specification.
 
-<details><summary>References</summary>
-<ul>
-<li><a href="https://miniapp-sandbox.xiaohongshu.com/minitool/guide">小工具开发者文档 · 小红书</a></li>
+**Tags**: `#generative UI`, `#TypeScript`, `#GitHub trending`, `#metadata-only`, `#open standard`
 
-</ul>
-</details>
+---
 
-**Tags**: `#AI Agents`, `#MCP`, `#Developer Tools`, `#Xiaohongshu`, `#Mini-programs`
+<a id="item-tech-blog-3"></a>
+### [Alibaba open-code-review: hybrid pipeline and LLM agent](https://github.com/alibaba/open-code-review) ⭐️ 2.0/10
+
+github · alibaba · Dec 27, 03:46
+
+**「Background」** Alibaba's open-code-review is a Go repository that appeared on GitHub's daily trending list \(61,954 total stars, 433 gained that day\). Its listing presents it as a code review tool built around a hybrid deterministic-pipeline and LLM-agent architecture.
+
+**「Solution」** The source describes the tool as secure, fast, efficient, and battle-tested at Alibaba's scale, with precise line-level comments and a built-in multi-language ruleset covering NPE, thread-safety, XSS, and SQL injection; it also says the tool is compatible with OpenAI and Anthropic. However, the listing offers no implementation detail on how the deterministic pipelines and LLM agent interact, no benchmarks, no tradeoff discussion, and no evidence for the scale or security claims. Those are therefore claims to verify in the repository itself, not established findings.
+
+**「Takeaway」** For now, the listing identifies a Go code-review project worth inspecting, but its marketing description is not enough to judge whether the hybrid architecture delivers on its claims.
+
+**Tags**: `#static-analysis`, `#code-review`, `#llm-agents`, `#go`, `#github-trending`
+
+---
+
+<a id="item-tech-blog-4"></a>
+### [google-gemini/demolab: Gemini Demo Skills, Prompts, and Scripts](https://github.com/google-gemini/demolab) ⭐️ 2.0/10
+
+github · google-gemini · Dec 27, 03:46
+
+**「Background」** This item is a GitHub daily-trending listing for google-gemini/demolab, a JavaScript repository described as "Skills, prompts, and scripts used to build and reproduce Gemini model demos." It arrived with only metadata, so there is no accompanying article, design rationale, or benchmark to weigh.
+
+**「Solution」** The listing reports the repository's stated purpose — packaging reusable skills, prompts, and scripts for constructing and reproducing Gemini model demos — alongside popularity figures of 10,840 total stars and 740 stars added that day. Nothing beyond that one-line description is included: no code samples, no account of how the skills or prompts are structured, no discussion of the Gemini API specifics involved, and no evidence about output quality or reproduction fidelity. The star counts reflect attention rather than verified technical substance, and the listing itself gives no way to confirm what the demo scripts actually do or how well they reproduce results.
+
+**「Takeaway」** The repository may be a useful collection of Gemini demo assets, but a trending card with a one-line description and star counts can only signal interest, not support any judgment about technical depth or practical value.
+
+**Tags**: `#Gemini API`, `#prompt engineering`, `#demo scripts`, `#GitHub trending`, `#metadata only`
+
+---
+
+<a id="item-tech-blog-5"></a>
+### [pi-web: TypeScript Web UI for the pi Coding Agent](https://github.com/agegr/pi-web) ⭐️ 2.0/10
+
+github · agegr · Dec 27, 03:46
+
+**「Background」** This GitHub trending entry presents agegr/pi-web, described only as a "Web UI for the pi coding agent" written in TypeScript. It appears as a repository listing with popularity figures rather than an article explaining a problem, motivation, or design context.
+
+**「Solution」** The listing identifies the project as a TypeScript-based web interface for the pi coding agent and reports 9,342 total stars, including 157 stars gained that day. No implementation details, architecture choices, tradeoffs, limitations, or measured results are provided, so the listing alone does not explain how the web UI works or what it offers beyond that one-line description.
+
+**「Takeaway」** The project's trending status reflects attention rather than demonstrated engineering quality; evaluating pi-web would require reading its repository documentation and source code.
+
+**Tags**: `#insufficient-content`, `#typescript`, `#coding-agent`, `#web-ui`, `#repository-listing`
+
+---
+
+<a id="item-tech-blog-6"></a>
+### [Horizon: AI-Powered News Radar on GitHub Trending](https://github.com/Thysrael/Horizon) ⭐️ 1.0/10
+
+github · Thysrael · Dec 27, 03:46
+
+**「Background」** The item is a GitHub daily trending listing for Thysrael/Horizon rather than a technical article, so it offers only a tagline and repository metadata, with no implementation details, benchmarks, or design discussion to evaluate.
+
+**「Solution」** The repository is described as a self-hosted AI news radar that generates daily briefings in both English and Chinese. It is written in Python and was listed with 19,777 total stars and 1,276 stars gained that day. The listing provides no explanation of how the summarization works, which models or data sources it uses, or how the daily briefings are produced, and there were no community comments to add context.
+
+**「Takeaway」** A trending listing and star count indicate visibility, but without technical documentation they cannot establish whether Horizon's AI news-radar approach is effective or well designed.
+
+**Tags**: `#GitHub repository`, `#AI news summarization`, `#metadata only`, `#no technical content`
+
+---
+
+<a id="item-tech-blog-7"></a>
+### [agent-sprite-forge: 2D Game Art Agent Skills on GitHub](https://github.com/0x0funky/agent-sprite-forge) ⭐️ 1.0/10
+
+github · 0x0funky · Dec 27, 03:46
+
+**「Background」** The source is a GitHub daily trending listing for 0x0funky/agent-sprite-forge, a Python repository described as providing agent skills that turn requests into 2D game art.
+
+**「Solution」** The listing says the project covers characters, moves, and maps, and has expanded to producing whole games playable in the browser. It reports 8,141 total stars and 512 stars gained that day. However, the source contains only trending metadata: it offers no implementation details, architecture, examples, benchmarks, or evidence for the description, and there are no community comments to add context.
+
+**「Takeaway」** High trending visibility indicates attention, not verified capability; evaluating the project would require consulting the repository itself.
+
+**Tags**: `#GitHub repository`, `#game art generation`, `#agent skills`, `#metadata only`
+
+---
+
+<a id="item-tech-blog-8"></a>
+### [Metadata-Only Trending Listing for an AI UI/UX Skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) ⭐️ 1.0/10
+
+github · nextlevelbuilder · Dec 27, 03:46
+
+**「Background」** A GitHub daily trending listing surfaced nextlevelbuilder/ui-ux-pro-max-skill, described as an AI skill that aims to supply design intelligence for building professional UI/UX across multiple platforms. The listing is the only available account of the project; no README, documentation, or community discussion accompanies it.
+
+**「Solution」** What the listing actually conveys is metadata: the project is written in Python, has accumulated 173,136 total stars, and gained 1,299 stars in a single day. It offers no description of how the skill encodes design intelligence, which platforms it targets, how it is invoked by an AI system, or what evidence supports its claims of professional-grade output. No tradeoffs, limitations, comparisons, or community commentary are present, so the author's mechanism and results cannot be reconstructed or evaluated from this entry alone. The one substantive signal is the star velocity, which indicates rapid attention rather than demonstrated technical merit.
+
+**「Takeaway」** A trending listing with strong daily star growth shows interest, not verified capability; determining whether this AI UI/UX skill has durable value requires examining the repository's documentation, implementation, and any evaluation evidence.
+
+**Tags**: `#github`, `#ai-skill`, `#ui-ux`, `#metadata-only`, `#trending`
+
+---
+
+<a id="item-tech-blog-9"></a>
+### [google/or-tools: A GitHub Trending Entry Without Technical Detail](https://github.com/google/or-tools) ⭐️ 1.0/10
+
+github · google · Dec 27, 03:46
+
+**「Background」** google/or-tools appeared on GitHub's daily trending list, identified only as "Google's Operations Research tools" and classified under C++. The entry reports 15,397 total stars and 207 stars gained that day, with no community comments attached.
+
+**「Solution」** The listing supplies no explanation of the problem the library addresses, how it is designed or used, what tradeoffs it makes, or any evidence behind its standing. Operations research in general concerns applying mathematical optimization to decision-making problems, but the entry does not say which solvers or components the project covers, what alternatives it competes with, or how it performs. The only quantitative signal available is star velocity, which is engagement metadata rather than a technical claim, so there is no mechanism or result to reconstruct and no basis for evaluating the repository's merits from this item alone.
+
+**「Takeaway」** A trending listing of this kind signals visibility and nothing more; a reader deciding whether to adopt google/or-tools would need to consult the repository's own documentation and code rather than its star counts.
+
+**Tags**: `#github-trending`, `#operations-research`, `#repository-listing`, `#no-technical-content`
+
+---
+
+<a id="item-tech-blog-10"></a>
+### [anthropics/claude-code-action Appears on GitHub Trending](https://github.com/anthropics/claude-code-action) ⭐️ 1.0/10
+
+github · anthropics · Dec 27, 03:46
+
+**「Background」** This item is a GitHub daily trending listing for anthropics/claude-code-action, a TypeScript repository by Anthropic. It records only metadata: roughly 11,050 total stars and 253 stars gained that day, with no repository description, article, or technical explanation attached.
+
+**「Solution」** The listing provides no account of what the action does, how it is implemented, or what problem it solves. The only signals available are the language label, the cumulative star count, and the single-day gain — popularity metrics that indicate attention but say nothing about technical merit, design choices, or measured results. No community discussion accompanies the entry to supply missing context.
+
+**「Takeaway」** A trending placement and star counts alone cannot support a technical judgment; a reader would need to consult the repository itself for any substantive evaluation of the tool.
+
+**Tags**: `#github-trending`, `#repository-listing`, `#no-substantive-content`, `#typescript`, `#claude-code`
 
 ---
 
 ## Financial News
 
 <a id="item-finance-news-1"></a>
-### [China Jan–Nov Industrial Profits Rise 14.8%, Led by Electronics](https://wallstreetcn.com/articles/3788981) ⭐️ 8.0/10
+### [BofA Survey: 56% of Fund Managers Expect AI Capex Cuts Within Six Months](https://wallstreetcn.com/articles/3788970) ⭐️ 8.0/10
 
-China's above-scale industrial enterprises earned combined profits of 7.45485 trillion yuan in January–November, up 14.8% from a year earlier, while November profits rose 4.9%, the National Bureau of Statistics said. Electronics-industry profits doubled \(up 1.0-fold\), contributing 10.0 percentage points to overall profit growth, which the bureau attributed to demand linked to artificial intelligence and computing.
+A Bank of America survey found that 56% of fund managers expect at least one leading AI investor to announce capital-spending cuts within six months, even as five tech giants’ latest quarterly capital spending totaled $239.6 billion, up 91% year over year.
 
-rss · 华尔街见闻 · Dec 27, 02:02
+rss · 华尔街见闻 · Dec 26, 07:49
 
-**「Background」** The statistics bureau's monthly industrial profit report covers enterprises above a designated size and compares cumulative results with the same period a year earlier.
+**「Background」** The share expecting a cut rose from 30% in October and 52% in November, according to reports on the December survey released Dec. 15.
 
-**Tags**: `#中国宏观经济`, `#工业企业利润`, `#国家统计局`, `#电子制造`, `#人工智能算力`
+**「Impact」** Survey respondents see AI debt as the most likely source of a systemic credit event \(42%\), ahead of private credit \(35%\) and government debt \(13%\), which would put lenders, data-centre landlords, chip suppliers and utilities under pressure if financing-dependent projects stall.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://finance.yahoo.com/markets/stocks/articles/56-fund-managers-now-expect-192024836.html?fr=sycsrp_catchall">56% of Fund Managers Now Expect Big Tech to Cut AI Spending</a></li>
+<li><a href="https://chipdispatch.com/articles/56-of-fund-managers-expect-big-tech-ai-spending-cuts">56% of fund managers expect Big Tech AI spending cuts</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#AI资本开支`, `#基金经理调查`, `#信用风险`, `#科技巨头`, `#债务融资`
 
 ---
 
 <a id="item-finance-news-2"></a>
-### [Morgan Stanley Flags 38-Gigawatt AI Power Gap in 2027 Outlook](https://wallstreetcn.com/articles/3788985) ⭐️ 7.0/10
+### [Morgan Stanley flags AI power and financing constraints in 2027 outlook](https://wallstreetcn.com/articles/3788985) ⭐️ 7.0/10
 
-Morgan Stanley's annual outlook treats AI as the core market driver for 2027 but estimates a 38-gigawatt U.S. data-center power gap over 2026–2028, up from its prior 33-gigawatt estimate, which could curb AI capital spending and U.S. corporate earnings. The bank still rates equities overweight with an S&amp;P 500 target of 8,700, while listing power and construction bottlenecks as a downside risk.
+Morgan Stanley's 2027 outlook, sent to clients in an 89-page note, says AI remains the market's core driver but warns that power shortages, financing needs and uncertain returns could constrain it; the bank raised its forecast US data-center power shortfall for 2026-2028 to 38 gigawatts from 33.
 
 rss · 华尔街见闻 · Dec 27, 02:54
 
-**「Background」** The outlook is part of Morgan Stanley's 2027 series, which argues that continued AI infrastructure investment should support growth and corporate earnings even as inflation poses challenges.
+**「Background」** Morgan Stanley says grid power costs $89 per megawatt-hour but connection can take six years, and counting idle GPUs raises the effective cost to $323, versus $131 for faster fuel-cell supply.
 
-**「Impact」** Because hardware is expected to make up 65% of new data-center capacity costs in 2027 and loans secured by chips are projected to reach $350 billion, a power-driven construction slowdown could also feed into credit markets if chip collateral values fall.
+**「Impact」** Morgan Stanley estimates AI-linked companies will account for 78% of the S&amp;P 500's 2027 earnings growth, so a slowdown in AI capital spending could affect the index beyond tech stocks.
 
-<details><summary>References</summary>
-<ul>
-<li><a href="https://www.morganstanley.com/Themes/outlooks">2027 Outlooks: Market and Economic Forecasts | Morgan Stanley</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#AI资本开支`, `#数据中心电力`, `#全球市场展望`, `#融资风险`, `#美股盈利`
+**Tags**: `#AI基础设施`, `#电力缺口`, `#资本开支`, `#融资风险`, `#摩根士丹利`
 
 ---
 
 <a id="item-finance-news-3"></a>
-### [AI-Assisted Attack Hits Bank Links of 50-Plus Chinese Payment Institutions](https://wallstreetcn.com/articles/3788979) ⭐️ 7.0/10
+### [China Jan–Nov industrial profits up 14.8%, led by electronics](https://wallstreetcn.com/articles/3788981) ⭐️ 7.0/10
 
-Hackers using AI tools breached the bank-enterprise direct-link settlement accounts of more than 50 Chinese third-party payment institutions, and one company had several million yuan transferred out, Caixin reported; the latest attacks occurred on the night of Dec. 24. It was mainland China's first such case since a global wave of AI-assisted attacks began in late September 2026, and total losses were not disclosed.
+Profit at large industrial enterprises in China rose 14.8% from a year earlier in January–November to 7.45 trillion yuan, National Bureau of Statistics data showed, as electronics profits doubled and contributed 10.0 percentage points to the overall gain.
 
-rss · 华尔街见闻 · Dec 27, 01:11
+rss · 华尔街见闻 · Dec 27, 02:02
 
-**「Background」** Bank-enterprise direct links let companies send payment instructions to banks through online-banking interfaces, often connected to enterprise resource planning \(ERP\) software such as Kingdee and Yonyou; attackers reportedly entered those systems and office-automation software, altered code and issued transfer orders.
+**「Background」** The NBS industrial-profit survey covers firms above a designated revenue threshold, and the same release reported profit growth of 4.9% for November alone.
 
-**Tags**: `#网络安全`, `#第三方支付`, `#银行业`, `#AI风险`, `#金融科技`
+**Tags**: `#China economy`, `#industrial profits`, `#electronics manufacturing`, `#high-tech manufacturing`, `#NBS data`
 
 ---
 
 <a id="item-finance-news-4"></a>
-### [China's chip equipment imports hit record $31.5 billion in first 11 months of 2026](https://www.tomshardware.com/tech-industry/semiconductors/chinas-chipmaking-equipment-imports-hit-a-record-usd31-5-billion-us-suppliers-pivot-to-southeast-asia-as-tight-asml-supply-limits-lithography-buys) ⭐️ 7.0/10
+### [Caixin: Over 50 Chinese payment firms hacked with AI tools](https://wallstreetcn.com/articles/3788979) ⭐️ 7.0/10
 
-China imported a record $31.5 billion of semiconductor manufacturing equipment in the first 11 months of 2026, according to SemiAnalysis data cited by Tom's Hardware, a total that excludes December shipments. Purchases shifted toward etching and deposition tools while lithography buys slowed, even though the market expected Chinese chipmakers to stock up on lithography systems before the US MATCH Act takes effect at the end of 2026.
+Caixin reported that hackers using AI tools breached the bank-enterprise direct-connection settlement accounts of more than 50 third-party payment institutions in China, with one affected company losing several million yuan; the latest wave of attacks occurred on the night of Dec. 24, reportedly the first such case in mainland China since a global wave of AI-assisted attacks began in late September 2026. The report cited unnamed payment-industry sources and did not name the institutions or specify total losses.
 
-telegram · zaihuapd · Dec 26, 12:13
+rss · 华尔街见闻 · Dec 27, 01:11
 
-**「Background」** The MATCH Act, short for Multilateral Alignment of Technology Controls on Hardware, is a US proposal that would extend tougher export controls to allied makers of chipmaking equipment; reporting on it says sales of deep-ultraviolet immersion lithography machines to China would be banned nationwide.
+**「Background」** Since late September 2026, financial institutions worldwide have been hit by a wave of attacks that Caixin reported appears to have used clusters of AI agents, affecting major banks in Europe, the U.S., Japan, Canada, Latin America, South Korea and Hong Kong.
 
-**「Impact」** As US equipment suppliers expand production in Southeast Asia, Singapore and Malaysia have become significant sources for Chinese fabs, a shift that makes China's access to US-origin tools more regional and more sensitive to export-compliance checks.
+**「Impact」** Boston Consulting Group estimates that accelerating security upgrades could cost global banks up to $25 billion, roughly double the $12 billion cost of an orderly transition, and Goldman Sachs traders warned such spending amounts to a new "cyber tax" that would squeeze IT budgets at banks and smaller lenders and erode savings from AI.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://asiatimes.com/2026/11/us-match-act-may-idle-asmls-duv-machines-in-china/">US MATCH Act may idle ASML&#x27;s DUV machines in China - Asia Times</a></li>
-<li><a href="https://newsletter.doomberg.com/p/match-kings">The US looks set to reignite the trade war with China . - Doomberg</a></li>
-<li><a href="https://eastasiaforum.org/2026/06/20/chinas-chipmaking-supply-chain-runs-through-southeast-asia/">China’s chipmaking supply chain runs through Southeast Asia</a></li>
+<li><a href="https://weekly.caixin.com/2026-12-11/102514343.html">封面报道｜金融黑客风暴 银行如何应对AI攻击_财新周刊频道_财新网</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#半导体设备`, `#中国进口`, `#半导体供应链`, `#光刻设备`, `#中美技术贸易`
+**Tags**: `#网络安全`, `#第三方支付`, `#AI风险`, `#银行业成本`, `#金融科技`
 
 ---
 {% endraw %}
